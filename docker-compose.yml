@@ -1,0 +1,9 @@
+services:
+  tashweesh-site:
+    image: ${IMAGE_NAME:-tashweesh-site:latest}
+    build:
+      context: .
+    container_name: tashweesh-site
+    ports:
+      - "8080:80"
+    restart: unless-stopped
